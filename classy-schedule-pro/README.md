@@ -1,73 +1,75 @@
-# Welcome to your Lovable project
+# Faculty Workload & Timetable Management System  
 
-## Project info
+A web-based application built using **vanilla JavaScript, HTML, and CSS** to manage faculty workloads, subjects, and class timetables in academic institutions. This project demonstrates dynamic DOM manipulation, data handling, conflict detection, and local storage usage — all without external libraries or frameworks.  
 
-**URL**: https://lovable.dev/projects/9d20a9f1-1f3b-4ab8-8d9b-ef012390d2a9
+---
 
-## How can I edit this code?
+## Features  
 
-There are several ways of editing your application.
+### Faculty Management  
+- Add, edit, and delete faculty records.  
+- Track department-wise faculty details.  
+- Auto-calculate each faculty’s workload (hours/week).  
 
-**Use Lovable**
+### Subject Management  
+- Add subjects with subject code, name, and weekly hours.  
+- Display all subjects in a tabular format.  
+- Track assigned vs. remaining hours for each subject.  
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/9d20a9f1-1f3b-4ab8-8d9b-ef012390d2a9) and start prompting.
+### Timetable Management  
+- Assign classes by selecting **day, time slot, faculty, subject, and room**.  
+- Display a **weekly timetable grid** (Mon–Fri, slots by hour).  
+- Prevent conflicts (no double-booking of faculty or overlapping slots).  
 
-Changes made via Lovable will be committed automatically to this repo.
+### Reports & Validation  
+- Show **faculty workload summary**.  
+- Highlight subjects with unassigned hours.  
+- Detect scheduling conflicts in real-time.  
 
-**Use your preferred IDE**
+### Data Storage  
+- Store data using **JavaScript objects & arrays**.  
+- Persist information with **localStorage** (data remains after page reload).  
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+---
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Project Workflow  
 
-Follow these steps:
+1. **Faculty Setup**  
+   - Add faculty using a simple form (ID, Name, Department).  
+   - View all faculty in a table with current workloads.  
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+2. **Subject Setup**  
+   - Add subjects with subject code, name, and weekly hours.  
+   - Display subjects in a list for reference during timetable assignment.  
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. **Timetable Assignment**  
+   - Select a day, time slot, faculty, subject, and room.  
+   - System checks for **conflicts** (faculty already teaching, subject hours exceeded).  
+   - If valid, slot is assigned and timetable grid updates dynamically.  
 
-# Step 3: Install the necessary dependencies.
-npm i
+4. **Workload & Conflict Checks**  
+   - Faculty workload updates automatically after each assignment.  
+   - System prevents over-allocating subjects or double-booking faculty.  
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+5. **Reports / Summary**  
+   - Dashboard shows number of faculty, subjects, and filled slots.  
+   - Timetable overview provides quick access to free/occupied slots.  
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## Tech Stack  
 
-**Use GitHub Codespaces**
+- **HTML5** – Structure  
+- **CSS3** – Styling  
+- **Vanilla JavaScript (ES6)** – Logic, DOM manipulation, conflict detection  
+- **LocalStorage** – Persistent data storage  
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+---
 
-## What technologies are used for this project?
+## Future Enhancements  
 
-This project is built with:
+- Export timetable as PDF/Excel.  
+- Add role-based login (Admin / Faculty).  
+- Generate automatic timetable suggestions.  
+- Add color-coded timetable view (faculty/subject-wise). 
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/9d20a9f1-1f3b-4ab8-8d9b-ef012390d2a9) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
